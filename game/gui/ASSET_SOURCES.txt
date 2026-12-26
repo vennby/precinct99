@@ -1,0 +1,4 @@
+Kalam-Regular.ttf
+Designed by Indian Type Foundry and distributed by Google Fonts.
+License: SIL Open Font License 1.1. See ../fonts/Kalam-OFL.txt.
+Source: https://github.com/google/fonts/tree/main/ofl/kalam
