@@ -1,0 +1,9 @@
+# precinct99
+
+`precinct99` is an investigative game built around the concepts of AI Safety, and inspired by the popular sitcom, Brooklyn 99.
+
+### Episode 1: DeliverU Debacle
+
+This episode was inspired by the [Deliveroo Incident](https://techcrunch.com/2021/01/04/italian-court-rules-against-discriminatory-deliveroo-rider-ranking-algorithm/) that took place in December 2020. The first episode aims to start with one of the **first AI risks** that almost every risk index highlights, and one that **existed well before generative AI hit the markets**.
+
+The episode fictionalizes interviews, the algorithm, and the publication minigames, and uses a different name than that of the company. This episode also aims to establish that **AI safety is not about villainizing corporations**, it's about **noticing** how well-intentioned engineering decisions can still create real-world harm when algorithms.
