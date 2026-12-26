@@ -1,0 +1,6 @@
+define h = Character("Holt", color="#e1ea87")
+define a = Character("Amy", color="#e1ea87")
+define r = Character("Rosa", color="#e1ea87")
+define j = Character("Jake", color="#e1ea87")
+define b = Character("Boyle", color="#e1ea87")
+define t = Character("Terry", color="#e1ea87")
