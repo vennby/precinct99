@@ -1,6 +1,8 @@
-# precinct99
+<h1 align="center"> precinct99 </h1>
 
-`precinct99` is an investigative game built around the concepts of AI Safety, and inspired by the popular sitcom, Brooklyn 99.
+<p align="center"> An investigative AI safety game, themed around Brooklyn 99. </p>
+
+<img src="src/assets/inspector.gif" width="2000">
 
 ### Episode 1: DeliverU Debacle
 
