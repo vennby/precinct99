@@ -1,0 +1,116 @@
+{
+    "episode_01_interviews_7d21d047": {
+        "area": [
+            240,
+            225,
+            1440,
+            225
+        ]
+    },
+    "episode_01_interviews_85999d49": {
+        "area": [
+            240,
+            225,
+            1440,
+            225
+        ],
+        "properties": "thought"
+    },
+    "episode_01_interviews_c56ca44c": {
+        "area": [
+            400,
+            225,
+            1120,
+            225
+        ],
+        "properties": "thought"
+    },
+    "interview_gabriele_0d9de07b": {
+        "area": [
+            240,
+            225,
+            1440,
+            225
+        ],
+        "properties": "thought"
+    },
+    "interview_gabriele_d3d9f811": {
+        "area": [
+            240,
+            180,
+            1440,
+            180
+        ],
+        "properties": "thought"
+    },
+    "interview_gabriele_dcef4a69": {
+        "area": [
+            240,
+            135,
+            1440,
+            225
+        ]
+    },
+    "interview_gabriele_ea0a6abd": {
+        "area": [
+            240,
+            225,
+            1440,
+            180
+        ],
+        "properties": "thought"
+    },
+    "interview_giulia_0f9f9712": {
+        "area": [
+            240,
+            135,
+            1440,
+            225
+        ]
+    },
+    "interview_giulia_1fb094f2": {
+        "area": [
+            240,
+            180,
+            1440,
+            180
+        ],
+        "properties": "thought"
+    },
+    "interview_giulia_ebb8afb4": {
+        "area": [
+            240,
+            225,
+            1440,
+            225
+        ],
+        "properties": "thought"
+    },
+    "interview_leonardo_17cbaf60": {
+        "area": [
+            240,
+            225,
+            1440,
+            225
+        ],
+        "properties": "thought"
+    },
+    "interview_leonardo_85999d49": {
+        "area": [
+            240,
+            225,
+            1440,
+            225
+        ],
+        "properties": "thought"
+    },
+    "interview_leonardo_e87a5719": {
+        "area": [
+            240,
+            225,
+            1440,
+            225
+        ],
+        "properties": "thought"
+    }
+}
