@@ -246,7 +246,7 @@ label interview_gabriele:
     hide amy
     show gabriele angry
 
-    ga "The algorithm is explainable, intepretable, verifiable. How favorable your outcome is simply depends on how consistent you input has been. I don't see what you mean."
+    ga "The algorithm is explainable, intepretable, verifiable. How favorable your outcome is simply depends on how consistent your input has been. I don't see what you mean."
 
     window hide
     call screen episode_01_interview_questions([
